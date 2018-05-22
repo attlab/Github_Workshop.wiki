@@ -67,4 +67,4 @@ set(findall(gca, 'Type', 'Line'),'LineWidth',2);
 [[https://github.com/attlab/Github_Workshop/blob/master/images/timing_errors.png]]
 
 
-**Happy timing! **
+**Happy timing!**
